@@ -862,14 +862,14 @@
     "name": "",
     "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
     "official": {
-      "name": "",
+      "name": "Petteri Hirvonen",
       "phone": "",
       "email": ""
     },
     "secretary": {
-      "name": "Nina Torri",
+      "name": "Riina Laiho",
       "phone": "",
-      "email": "ninatorri@msn.com"
+      "email": "riina.laiho@hotmail.com"
     },
     "judges": [
       "Montonen Mikael",
@@ -882,7 +882,7 @@
       "normal": 45
     },
     "cost_member": {
-      "normal": 40
+      "normal": 35
     },
     "classes": [
       {
@@ -896,7 +896,7 @@
         "judge": []
       }
     ],
-    "places": 60,
+    "places": 0,
     "state": "tentative",
     "entry_start": "2027-03-25",
     "entry_end": "2027-04-15",
@@ -918,14 +918,14 @@
     "name": "NOWT piirinmestaruuskoe",
     "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
     "official": {
-      "name": "",
+      "name": "Petteri Hirvonen",
       "phone": "",
       "email": ""
     },
     "secretary": {
-      "name": "Nina Torri",
+      "name": "Riina Laiho",
       "phone": "",
-      "email": "ninatorri@msn.com"
+      "email": "riina.laiho@hotmail.com"
     },
     "judges": [
       "Montonen Mikael",
@@ -933,8 +933,10 @@
       "Väisänen Riitta",
       "Hirvonen Petteri"
     ],
-    "description": "",
-    "cost": "",
+    "description": "Koe on Kymenläänin kennelpiiri ry.n piirinmestaruuskoe. Etusijalla kokeeseen ovat Kymenlääniin Kennelpiirin alueella asuvat koirakot. Kaakon Noutajakoirayhdistyksen jäsenyys ei oikeuta edullisempaan osallistumismaksuun.",
+    "cost": {
+      "normal": 45
+    },
     "cost_member": "",
     "classes": [
       {
@@ -943,7 +945,7 @@
         "judge": []
       }
     ],
-    "places": 20,
+    "places": 0,
     "state": "tentative",
     "entry_start": "2027-03-25",
     "entry_end": "2027-04-15",
@@ -1630,21 +1632,25 @@
     "name": "",
     "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
     "official": {
-      "name": "",
+      "name": "Heli Kopra",
       "phone": "",
-      "email": ""
+      "email": "kopraheli@gmail.com"
     },
     "secretary": {
-      "name": "Nina Torri",
+      "name": "Heli Korpinen",
       "phone": "",
-      "email": "ninatorri@msn.com"
+      "email": "wildfay@gmail.com"
     },
     "judges": [
       "Fontell Ari-Pekka"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 50
+    },
+    "cost_member": {
+      "normal": 35
+    },
     "classes": [],
     "places": 16,
     "state": "tentative",
@@ -2031,39 +2037,42 @@
   {
     "id": "gl0J78zkK1",
     "type": "NOME-B",
-    "levels": "AVO (La)",
-    "date": "12.-13.06.2027",
+    "levels": "ALO (La)",
+    "date": "12.06.2027",
     "date_sort": "2027-06-12T03:00:00+03:00",
-    "end_date_sort": "2027-06-13T03:00:00+03:00",
+    "end_date_sort": "2027-06-12T03:00:00+03:00",
     "entry_date": "01.05.-22.05.",
     "location": "Kaakon toiminta-alue",
     "coordinates": null,
-    "name": "Tassun-Cup ",
+    "name": "",
     "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
     "official": {
-      "name": "",
-      "phone": "",
-      "email": ""
-    },
-    "secretary": {
       "name": "Nina Torri",
       "phone": "",
       "email": "ninatorri@msn.com"
+    },
+    "secretary": {
+      "name": "Mika Kuoppamäki",
+      "phone": "",
+      "email": "mkuoppamaki@gmail.com"
     },
     "judges": [
       "Silvennoinen Kari"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 50
+    },
+    "cost_member": {
+      "normal": 40
+    },
     "classes": [
       {
-        "class": "AVO",
-        "date": "2027-06-12",
-        "judge": []
+        "class": "ALO",
+        "date": "2027-06-12"
       }
     ],
-    "places": 30,
+    "places": 15,
     "state": "tentative",
     "entry_start": "2027-05-01",
     "entry_end": "2027-05-22",
@@ -2449,6 +2458,57 @@
     "entry_start": "2027-05-17",
     "entry_end": "2027-05-30",
     "entries": 0
+  },
+  {
+    "id": "U5ziqZJKtM",
+    "type": "NOME-B",
+    "levels": "AVO (Su)",
+    "date": "13.06.2027",
+    "date_sort": "2027-06-13T03:00:00+03:00",
+    "end_date_sort": "2027-06-13T03:00:00+03:00",
+    "entry_date": "02.05.-23.05.",
+    "location": "Kaakon toiminta-alue",
+    "coordinates": null,
+    "name": "Tassun-Cup",
+    "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
+    "official": {
+      "name": "Nina Torri",
+      "phone": "",
+      "email": "ninatorri@msn.com"
+    },
+    "secretary": {
+      "name": "Mika Kuoppamäki",
+      "phone": "",
+      "email": "mkuoppamaki@gmail.com"
+    },
+    "judges": [
+      "Silvennoinen Kari"
+    ],
+    "description": "",
+    "cost": {
+      "normal": 50
+    },
+    "cost_member": {
+      "normal": 40
+    },
+    "classes": [
+      {
+        "class": "AVO",
+        "date": "2027-06-13",
+        "judge": [
+          {
+            "id": 4100231,
+            "name": "Silvennoinen Kari",
+            "official": true
+          }
+        ]
+      }
+    ],
+    "places": 15,
+    "state": "tentative",
+    "entry_start": "2027-05-02",
+    "entry_end": "2027-05-23",
+    "entries": null
   },
   {
     "id": "9_0-430dtk",
@@ -3311,36 +3371,55 @@
     "date_sort": "2027-07-10T03:00:00+03:00",
     "end_date_sort": "2027-07-11T03:00:00+03:00",
     "entry_date": "29.05.-19.06.",
-    "location": "Kaakon toiminta-alue",
-    "coordinates": null,
+    "location": "Kouvola",
+    "coordinates": [
+      60.8679237,
+      26.7041116
+    ],
     "name": "Cherry´s Cup",
     "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
     "official": {
-      "name": "",
+      "name": "Sari Tyni",
       "phone": "",
-      "email": ""
+      "email": "sarityni69@gmail.com"
     },
     "secretary": {
-      "name": "Nina Torri",
+      "name": "Marika Immonen",
       "phone": "",
-      "email": "ninatorri@msn.com"
+      "email": "marika.immonen73@gmail.com"
     },
     "judges": [
       "Särkänlahti Jari"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 50
+    },
+    "cost_member": {
+      "normal": 40
+    },
     "classes": [
       {
         "class": "ALO",
         "date": "2027-07-10",
-        "judge": []
+        "judge": [
+          {
+            "id": 4055276,
+            "name": "Särkänlahti Jari",
+            "official": true
+          }
+        ]
       },
       {
         "class": "ALO",
         "date": "2027-07-11",
-        "judge": []
+        "judge": [
+          {
+            "id": 4055276,
+            "name": "Särkänlahti Jari",
+            "official": true
+          }
+        ]
       }
     ],
     "places": 30,
@@ -5174,8 +5253,11 @@
     "date_sort": "2027-08-14T03:00:00+03:00",
     "end_date_sort": "2027-08-15T03:00:00+03:00",
     "entry_date": "03.07.-24.07.",
-    "location": "Kaakon toiminta-alue",
-    "coordinates": null,
+    "location": "Savitaipale",
+    "coordinates": [
+      61.1977254,
+      27.6826503
+    ],
     "name": "Kymenläänin kennelpiiri ry.n piirinmestaruus ja Karjala-Cup",
     "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
     "official": {
@@ -5184,14 +5266,14 @@
       "email": ""
     },
     "secretary": {
-      "name": "Nina Torri",
+      "name": "Inka Tirkkonen",
       "phone": "",
-      "email": "ninatorri@msn.com"
+      "email": "inka.tirkkonen@gmail.com"
     },
     "judges": [
       "Puttonen Pasi-Petteri"
     ],
-    "description": "",
+    "description": "Koe on Kymenläänin kennelpiiri ry.n piirinmestaruuskoe, etusijalla ovat Kymenläänin kennelpiirin alueella asuvat koirakot. Kaakon Noutajakoirayhdistyksen jäsenyys ei oikeuta edullisempaan koemaksuun",
     "cost": "",
     "cost_member": "",
     "classes": [
@@ -6283,9 +6365,9 @@
     "name": "",
     "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
     "official": {
-      "name": "",
+      "name": "Taija Mäkelä",
       "phone": "",
-      "email": ""
+      "email": "pamumakela74@gmail.com"
     },
     "secretary": {
       "name": "Nina Torri",
@@ -6296,8 +6378,12 @@
       "Villikka Katja"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 50
+    },
+    "cost_member": {
+      "normal": 35
+    },
     "classes": [],
     "places": 32,
     "state": "tentative",
@@ -6579,9 +6665,9 @@
       "email": "jukkasimpura1@gmail.com"
     },
     "secretary": {
-      "name": "Nina Torri",
+      "name": "Riina Laiho",
       "phone": "",
-      "email": "ninatorri@msn.com"
+      "email": "riina.laiho@hotmail.com"
     },
     "judges": [
       "Salo Mervi",
