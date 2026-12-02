@@ -2713,7 +2713,8 @@
       "email": ""
     },
     "judges": [
-      ""
+      "Uusimäki Pekka",
+      "Särkänlahti Jari"
     ],
     "description": "",
     "cost": "",
@@ -2726,6 +2727,13 @@
           "ap",
           "ip"
         ],
+        "judge": [
+          {
+            "id": 4055276,
+            "name": "Särkänlahti Jari",
+            "official": true
+          }
+        ],
         "places": 15
       },
       {
@@ -2734,6 +2742,13 @@
         "groups": [
           "ap",
           "ip"
+        ],
+        "judge": [
+          {
+            "id": 653323,
+            "name": "Uusimäki Pekka",
+            "official": true
+          }
         ],
         "places": 12
       },
@@ -2744,6 +2759,13 @@
           "ap",
           "ip"
         ],
+        "judge": [
+          {
+            "id": 4055276,
+            "name": "Särkänlahti Jari",
+            "official": true
+          }
+        ],
         "places": 15
       },
       {
@@ -2752,6 +2774,13 @@
         "groups": [
           "ip"
         ],
+        "judge": [
+          {
+            "id": 653323,
+            "name": "Uusimäki Pekka",
+            "official": true
+          }
+        ],
         "places": 8
       },
       {
@@ -2759,6 +2788,13 @@
         "date": "2027-06-20",
         "groups": [
           "ap"
+        ],
+        "judge": [
+          {
+            "id": 653323,
+            "name": "Uusimäki Pekka",
+            "official": true
+          }
         ],
         "places": 6
       }
@@ -2811,6 +2847,48 @@
     "state": "tentative",
     "entry_start": "2027-05-08",
     "entry_end": "2027-05-29",
+    "entries": null
+  },
+  {
+    "id": "SqWES-r0Fj",
+    "type": "NOU",
+    "levels": "N/A",
+    "date": "02.07.2027",
+    "date_sort": "2027-07-02T03:00:00+03:00",
+    "end_date_sort": "2027-07-02T03:00:00+03:00",
+    "entry_date": "07.06.-20.06.",
+    "location": "Heinola",
+    "coordinates": [
+      61.2027188,
+      26.031371
+    ],
+    "name": "Iltataipparit (ilm. klo 14.00, koe alkaa klo 15.00)",
+    "organizer": "PÄIJÄT-HÄMEEN NOUTAJAKOIRAYHDISTYS",
+    "official": {
+      "name": "",
+      "phone": "",
+      "email": ""
+    },
+    "secretary": {
+      "name": "Anu Poikela",
+      "phone": "",
+      "email": "anuemilia@hotmail.com"
+    },
+    "judges": [
+      "Fontell Ari-Pekka"
+    ],
+    "description": "Etusija järjestävän yhdistyksen jäsenillä sekä yhdistyksen kokeissa talkoilleilla. (Koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenten osallistumismaksu 45 €. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.",
+    "cost": {
+      "normal": 55
+    },
+    "cost_member": {
+      "normal": 45
+    },
+    "classes": [],
+    "places": 8,
+    "state": "tentative",
+    "entry_start": "2027-06-07",
+    "entry_end": "2027-06-20",
     "entries": null
   },
   {
@@ -3979,6 +4057,48 @@
     "state": "tentative",
     "entry_start": "2027-06-06",
     "entry_end": "2027-06-27",
+    "entries": null
+  },
+  {
+    "id": "UFkAbeTYNw",
+    "type": "NOU",
+    "levels": "N/A",
+    "date": "23.07.2027",
+    "date_sort": "2027-07-23T03:00:00+03:00",
+    "end_date_sort": "2027-07-23T03:00:00+03:00",
+    "entry_date": "28.06.-11.07.",
+    "location": "Heinola",
+    "coordinates": [
+      61.2027188,
+      26.031371
+    ],
+    "name": "Iltataipparit (ilm. klo 14.00, koe alkaa klo 15.00)",
+    "organizer": "PÄIJÄT-HÄMEEN NOUTAJAKOIRAYHDISTYS",
+    "official": {
+      "name": "Minna Helenius",
+      "phone": "",
+      "email": ""
+    },
+    "secretary": {
+      "name": "Heli Eriksson",
+      "phone": "",
+      "email": "hoksanen@gmail.com"
+    },
+    "judges": [
+      "Martikainen Maarit"
+    ],
+    "description": "Etusija järjestävän yhdistyksen jäsenillä sekä yhdistyksen kokeissa talkoilleilla. (Koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenten osallistumismaksu 45 €. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.",
+    "cost": {
+      "normal": 55
+    },
+    "cost_member": {
+      "normal": 45
+    },
+    "classes": [],
+    "places": 8,
+    "state": "tentative",
+    "entry_start": "2027-06-28",
+    "entry_end": "2027-07-11",
     "entries": null
   },
   {
