@@ -273,6 +273,66 @@
     "entries": null
   },
   {
+    "id": "tn7iUSxSM9",
+    "type": "EPÄVIRALLINEN",
+    "levels": "ALO (Su), AVO (Su), VOI (Su)",
+    "date": "21.03.2027",
+    "date_sort": "2027-03-21T02:00:00+02:00",
+    "end_date_sort": "2027-03-21T02:00:00+02:00",
+    "entry_date": "07.02.-28.02.",
+    "location": "Päijät-Häme",
+    "coordinates": [
+      61.2296902,
+      25.8105246
+    ],
+    "name": "IWT TUKI MÖLLI-WT",
+    "organizer": "PÄIJÄT-HÄMEEN NOUTAJAKOIRAYHDISTYS",
+    "official": {
+      "name": "",
+      "phone": "",
+      "email": ""
+    },
+    "secretary": {
+      "name": "Minna Helenius",
+      "phone": "",
+      "email": ""
+    },
+    "judges": [
+      ""
+    ],
+    "description": "",
+    "cost": "",
+    "cost_member": "",
+    "classes": [
+      {
+        "class": "ALO",
+        "date": "2027-03-21",
+        "groups": [
+          "kp"
+        ]
+      },
+      {
+        "class": "AVO",
+        "date": "2027-03-21",
+        "groups": [
+          "kp"
+        ]
+      },
+      {
+        "class": "VOI",
+        "date": "2027-03-21",
+        "groups": [
+          "kp"
+        ]
+      }
+    ],
+    "places": null,
+    "state": "tentative",
+    "entry_start": "2027-02-07",
+    "entry_end": "2027-02-28",
+    "entries": null
+  },
+  {
     "id": "jHhHIWonYx",
     "type": "EPÄVIRALLINEN",
     "levels": "N/A",
@@ -1627,8 +1687,11 @@
     "date_sort": "2027-05-29T03:00:00+03:00",
     "end_date_sort": "2027-05-29T03:00:00+03:00",
     "entry_date": "17.04.-08.05.",
-    "location": "Kaakon toiminta-alue",
-    "coordinates": null,
+    "location": "Kouvola",
+    "coordinates": [
+      60.8679237,
+      26.7041116
+    ],
     "name": "",
     "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
     "official": {
@@ -2042,8 +2105,11 @@
     "date_sort": "2027-06-12T03:00:00+03:00",
     "end_date_sort": "2027-06-12T03:00:00+03:00",
     "entry_date": "01.05.-22.05.",
-    "location": "Kaakon toiminta-alue",
-    "coordinates": null,
+    "location": "Mäntyharju",
+    "coordinates": [
+      61.4168779,
+      26.8803565
+    ],
     "name": "",
     "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
     "official": {
@@ -2467,8 +2533,11 @@
     "date_sort": "2027-06-13T03:00:00+03:00",
     "end_date_sort": "2027-06-13T03:00:00+03:00",
     "entry_date": "02.05.-23.05.",
-    "location": "Kaakon toiminta-alue",
-    "coordinates": null,
+    "location": "Mäntyharju",
+    "coordinates": [
+      61.4168779,
+      26.8803565
+    ],
     "name": "Tassun-Cup",
     "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
     "official": {

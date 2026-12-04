@@ -12597,7 +12597,7 @@
       {
         "class": "ALO",
         "date": "2026-12-12",
-        "entries": 27,
+        "entries": 31,
         "groups": [
           "kp"
         ],
@@ -12628,7 +12628,7 @@
       {
         "class": "AVO",
         "date": "2026-12-12",
-        "entries": 6,
+        "entries": 7,
         "groups": [
           "kp"
         ],
@@ -12692,6 +12692,6 @@
     "state": "confirmed",
     "entry_start": "2026-11-05",
     "entry_end": "2026-12-04",
-    "entries": 38
+    "entries": 43
   }
 ]
