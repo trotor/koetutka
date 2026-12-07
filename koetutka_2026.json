@@ -12564,7 +12564,7 @@
     "date": "12.12.2026",
     "date_sort": "2026-12-12T02:00:00+02:00",
     "end_date_sort": "2026-12-12T02:00:00+02:00",
-    "entry_date": "05.11.-04.12.",
+    "entry_date": "05.11.-10.12.",
     "location": "Orimattila",
     "coordinates": [
       60.805137,
@@ -12659,7 +12659,7 @@
       {
         "class": "VOI",
         "date": "2026-12-12",
-        "entries": 5,
+        "entries": 9,
         "groups": [
           "kp"
         ],
@@ -12691,7 +12691,7 @@
     "places": 60,
     "state": "confirmed",
     "entry_start": "2026-11-05",
-    "entry_end": "2026-12-04",
-    "entries": 40
+    "entry_end": "2026-12-10",
+    "entries": 44
   }
 ]
