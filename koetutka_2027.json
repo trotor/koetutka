@@ -164,59 +164,36 @@
       "",
       ""
     ],
-    "description": "Talkoolaisille edullisempi osallistumismaksu! Talkoilu sovittava  ENNEN halvemman maksun käyttöä! Osallistumismaksuun sisältyy lounas.\n\nOsallistumisoikeus alokasluokkaan niillä koirilla, joilla ei virallisissa kokeissa ole osallistumisoikeutta avoimeen luokkaan. Taipumuskoevaatimusta ei ole. \n\nTalvinome on ensisijaisesti yksilökilpailu, joukkuekilpailun joukkueiden koirakot valitaan yksilökilpailuun mukaan mahtuneista koirakoista ja ilmoitetaan kisapaikalla ensimmäisenä vuorossa olevan koirakon toimesta, kokeen toimistossa.\n\nTuomarit:\n",
+    "description": "Talkoolaisille edullisempi osallistumismaksu! Talkoilu sovittava  ENNEN halvemman maksun käyttöä! \nOsallistumismaksuun sisältyy lounas kaikille osallistujille.\n\nOsallistumisoikeus alokasluokkaan niillä koirilla, joilla ei virallisissa kokeissa ole osallistumisoikeutta avoimeen luokkaan (nomeb tai wt). Taipumuskoevaatimusta ei ole. \n\nTalvinome on ensisijaisesti yksilökilpailu, joukkuekilpailun joukkueiden koirakot valitaan yksilökilpailuun mukaan mahtuneista koirakoista ja ilmoitetaan kisapaikalla ensimmäisenä vuorossa olevan koirakon toimesta, kokeen toimistossa, tai ilmoittautumisen yhteydessä koekalenteriin (uusi ominaisuus). \n\nTuomarit: Jenni Alppisara, Annika Kontinaho, Heli Eriksson, Janne Paananen. ",
     "cost": {
       "custom": {
-        "cost": 0,
+        "cost": 35,
         "description": {
           "fi": "Talkoolaisen osallistusmismaksu ",
           "en": ""
         }
       },
-      "normal": 0
+      "normal": 45
     },
     "cost_member": {
       "custom": {
-        "cost": 0,
+        "cost": 35,
         "description": {
           "fi": "Talkoolaisen osallistusmismaksu ",
           "en": ""
         }
       },
-      "normal": 0
+      "normal": 45
     },
     "classes": [
       {
         "class": "ALO",
         "date": "2027-03-13",
-        "entries": 0,
-        "judge": [
-          {
-            "id": -1,
-            "name": " ",
-            "official": false
-          },
-          {
-            "id": -2,
-            "name": "",
-            "official": false
-          },
-          {
-            "id": -3,
-            "name": "",
-            "official": false
-          },
-          {
-            "id": -4,
-            "name": "",
-            "official": false
-          }
-        ],
-        "members": 0
+        "places": 70
       }
     ],
-    "places": 67,
-    "state": "tentative",
+    "places": 70,
+    "state": "confirmed",
     "entry_start": "2027-01-30",
     "entry_end": "2027-02-26",
     "entries": 0
@@ -1983,11 +1960,15 @@
       "email": "sirpa.lastunen-turppa@kopteri.net"
     },
     "judges": [
-      ""
+      "Salonen Tommy"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 45
+    },
+    "cost_member": {
+      "normal": 35
+    },
     "classes": [],
     "places": 16,
     "state": "tentative",
@@ -5286,20 +5267,24 @@
     "organizer": "SAVON NUUSKUT RY",
     "official": {
       "name": "Elina Halonen",
-      "phone": "",
+      "phone": "0443631749",
       "email": "elina.halonen1@gmail.com"
     },
     "secretary": {
-      "name": "",
-      "phone": "",
-      "email": ""
+      "name": "Juuli Ahonen",
+      "phone": "0442155599",
+      "email": "ahonen.juuli@gmail.com"
     },
     "judges": [
       "Hukkanen Tuija"
     ],
     "description": "Etusijalla jäsenet ja kutsutut.",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 55
+    },
+    "cost_member": {
+      "normal": 45
+    },
     "classes": [
       {
         "class": "VOI",
@@ -5312,7 +5297,7 @@
         "judge": []
       }
     ],
-    "places": null,
+    "places": 24,
     "state": "tentative",
     "entry_start": "2027-07-03",
     "entry_end": "2027-07-24",
