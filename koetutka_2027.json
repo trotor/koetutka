@@ -729,7 +729,7 @@
     "date": "01.-02.05.2027",
     "date_sort": "2027-05-01T03:00:00+03:00",
     "end_date_sort": "2027-05-02T03:00:00+03:00",
-    "entry_date": "20.03.-10.04.",
+    "entry_date": "28.03.-18.04.",
     "location": "Tampere",
     "coordinates": [
       61.4977929,
@@ -754,8 +754,12 @@
       "Pöppönen Pasi"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 45
+    },
+    "cost_member": {
+      "normal": 35
+    },
     "classes": [
       {
         "class": "ALO",
@@ -814,8 +818,8 @@
     ],
     "places": 160,
     "state": "tentative",
-    "entry_start": "2027-03-20",
-    "entry_end": "2027-04-10",
+    "entry_start": "2027-03-28",
+    "entry_end": "2027-04-18",
     "entries": null
   },
   {
@@ -2297,7 +2301,7 @@
       "Ronkainen Reima",
       "Torila Mika"
     ],
-    "description": "Koe järjestetään Karjalan Erämessujen ympärisössä! Etusija järjestävän yhdistyksen jäsenillä sekä yhdistyksen kokeissa talkoilleilla. (\"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenten osallistumismaksu 40 €, ei jäsenten 45 €. Koemaksu palautetaan koepaikan saaneille vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Ohjaajan/omistajan peruessa ilmoittautumisen, pidätetään maksunpalautuksesta 4 € käsittelykulu.",
+    "description": "Koe järjestetään Karjalan Erämessujen ympäristössä! Etusija järjestävän yhdistyksen jäsenillä sekä yhdistyksen kokeissa talkoilleilla. (\"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenten osallistumismaksu 40 €, ei jäsenten 45 €. Koemaksu palautetaan koepaikan saaneille vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Ohjaajan/omistajan peruessa ilmoittautumisen, pidätetään maksunpalautuksesta 4 € käsittelykulu.",
     "cost": {
       "normal": 45
     },
@@ -2977,6 +2981,66 @@
     "state": "tentative",
     "entry_start": "2027-05-21",
     "entry_end": "2027-06-11",
+    "entries": null
+  },
+  {
+    "id": "F09zSZ_b-z",
+    "type": "NOME-B",
+    "levels": "VOI (La, Su)",
+    "date": "03.-04.07.2027",
+    "date_sort": "2027-07-03T03:00:00+03:00",
+    "end_date_sort": "2027-07-04T03:00:00+03:00",
+    "entry_date": "05.06.-26.06.",
+    "location": "Liperi",
+    "coordinates": [
+      62.5314503,
+      29.3872024
+    ],
+    "name": "",
+    "organizer": "POHJOIS-KARJALAN NOUTAJAKOIRAYHDIST",
+    "official": {
+      "name": "Henna Tuononen",
+      "phone": "",
+      "email": "hennatuononen1@gmail.com"
+    },
+    "secretary": {
+      "name": "Essi Partti",
+      "phone": "",
+      "email": "essi.pknoutajat@outlook.com"
+    },
+    "judges": [
+      "Hartikainen Jari"
+    ],
+    "description": "Etusija järjestävän yhdistyksen jäsenillä sekä yhdistyksen kokeissa talkoilleilla. (\"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenten osallistumismaksu 45 €, ei jäsenten 50 €. Koemaksu palautetaan koepaikan saaneille vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Ohjaajan/omistajan peruessa ilmoittautumisen, pidätetään maksunpalautuksesta 4 € käsittelykulu.",
+    "cost": {
+      "normal": 50
+    },
+    "cost_member": {
+      "normal": 45
+    },
+    "classes": [
+      {
+        "class": "VOI",
+        "date": "2027-07-03",
+        "judge": [
+          {
+            "id": 696622,
+            "name": "Hartikainen Jari",
+            "official": true
+          }
+        ],
+        "places": 12
+      },
+      {
+        "class": "VOI",
+        "date": "2027-07-04",
+        "places": 12
+      }
+    ],
+    "places": 24,
+    "state": "tentative",
+    "entry_start": "2027-06-05",
+    "entry_end": "2027-06-26",
     "entries": null
   },
   {
@@ -4593,7 +4657,7 @@
     "date": "31.-01.08.2027",
     "date_sort": "2027-07-31T03:00:00+03:00",
     "end_date_sort": "2027-08-01T03:00:00+03:00",
-    "entry_date": "19.06.-27.07.",
+    "entry_date": "19.06.-18.07.",
     "location": "Kuopio",
     "coordinates": [
       62.8924641,
@@ -4616,8 +4680,12 @@
       "Tenhunen Matti"
     ],
     "description": "Koe järjestetään Kuopio, Nilsiä, Siilinjärvi suunnalla, paikka vahvistuu myöhemmin.",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 45
+    },
+    "cost_member": {
+      "normal": 35
+    },
     "classes": [
       {
         "class": "VOI",
@@ -4657,7 +4725,7 @@
     "places": 48,
     "state": "tentative",
     "entry_start": "2027-06-19",
-    "entry_end": "2027-07-27",
+    "entry_end": "2027-07-18",
     "entries": null
   },
   {
@@ -5421,7 +5489,7 @@
     "judges": [
       "Oikarinen Jyrki"
     ],
-    "description": "Piirinmestaruuskoe. Etusija piirinmestaruutta tavoittelevilla koirakoilla, joille kokeen hinta 45 €. Tämän jälkeen etusijalla jäsenet, jotka eivät osallistu piirinmestaruuskilpaan (koemaksu 45 €). Ei jäsenten koemaksu 50 €. Koemaksu palautetaan koepaikan saaneille vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Ohjaajan/omistajan peruessa ilmoittautumisen, pidätetään maksunpalautuksesta 4 € käsittelykulu. Maksu koepaikan varmistuttua!",
+    "description": "Piirinmestaruuskoe. Etusija piirinmestaruutta tavoittelevilla koirakoilla, joille kokeen hinta 45 €. Tämän jälkeen etusijalla jäsenet, jotka eivät osallistu piirinmestaruuskilpaan (koemaksu 45 €) ja yhdistyksen kokeissa talkoilleet. (\"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.). Ei jäsenten koemaksu 50 €. Koemaksu palautetaan koepaikan saaneille vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Ohjaajan/omistajan peruessa ilmoittautumisen, pidätetään maksunpalautuksesta 4 € käsittelykulu. Maksu koepaikan varmistuttua!",
     "cost": {
       "normal": 50
     },
