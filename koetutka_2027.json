@@ -894,7 +894,7 @@
     "date": "06.05.2027",
     "date_sort": "2027-05-06T03:00:00+03:00",
     "end_date_sort": "2027-05-06T03:00:00+03:00",
-    "entry_date": "25.03.-15.04.",
+    "entry_date": "25.03.-21.04.",
     "location": "Kouvola",
     "coordinates": [
       60.8679237,
@@ -940,7 +940,7 @@
     "places": 0,
     "state": "tentative",
     "entry_start": "2027-03-25",
-    "entry_end": "2027-04-15",
+    "entry_end": "2027-04-21",
     "entries": null
   },
   {
@@ -950,7 +950,7 @@
     "date": "06.05.2027",
     "date_sort": "2027-05-06T03:00:00+03:00",
     "end_date_sort": "2027-05-06T03:00:00+03:00",
-    "entry_date": "25.03.-15.04.",
+    "entry_date": "25.03.-21.04.",
     "location": "Kouvola",
     "coordinates": [
       60.8679237,
@@ -989,7 +989,7 @@
     "places": 0,
     "state": "tentative",
     "entry_start": "2027-03-25",
-    "entry_end": "2027-04-15",
+    "entry_end": "2027-04-21",
     "entries": null
   },
   {
@@ -1667,7 +1667,7 @@
     "date": "29.05.2027",
     "date_sort": "2027-05-29T03:00:00+03:00",
     "end_date_sort": "2027-05-29T03:00:00+03:00",
-    "entry_date": "17.04.-08.05.",
+    "entry_date": "17.04.-09.05.",
     "location": "Kouvola",
     "coordinates": [
       60.8679237,
@@ -1699,7 +1699,7 @@
     "places": 16,
     "state": "tentative",
     "entry_start": "2027-04-17",
-    "entry_end": "2027-05-08",
+    "entry_end": "2027-05-09",
     "entries": null
   },
   {
@@ -2089,7 +2089,7 @@
     "date": "12.06.2027",
     "date_sort": "2027-06-12T03:00:00+03:00",
     "end_date_sort": "2027-06-12T03:00:00+03:00",
-    "entry_date": "01.05.-22.05.",
+    "entry_date": "01.05.-23.05.",
     "location": "Mäntyharju",
     "coordinates": [
       61.4168779,
@@ -2126,7 +2126,7 @@
     "places": 15,
     "state": "tentative",
     "entry_start": "2027-05-01",
-    "entry_end": "2027-05-22",
+    "entry_end": "2027-05-23",
     "entries": null
   },
   {
@@ -2517,7 +2517,7 @@
     "date": "13.06.2027",
     "date_sort": "2027-06-13T03:00:00+03:00",
     "end_date_sort": "2027-06-13T03:00:00+03:00",
-    "entry_date": "02.05.-23.05.",
+    "entry_date": "01.05.-23.05.",
     "location": "Mäntyharju",
     "coordinates": [
       61.4168779,
@@ -2560,7 +2560,7 @@
     ],
     "places": 15,
     "state": "tentative",
-    "entry_start": "2027-05-02",
+    "entry_start": "2027-05-01",
     "entry_end": "2027-05-23",
     "entries": null
   },
@@ -3562,7 +3562,7 @@
     "date": "10.-11.07.2027",
     "date_sort": "2027-07-10T03:00:00+03:00",
     "end_date_sort": "2027-07-11T03:00:00+03:00",
-    "entry_date": "29.05.-19.06.",
+    "entry_date": "29.05.-20.06.",
     "location": "Kouvola",
     "coordinates": [
       60.8679237,
@@ -3617,7 +3617,7 @@
     "places": 30,
     "state": "tentative",
     "entry_start": "2027-05-29",
-    "entry_end": "2027-06-19",
+    "entry_end": "2027-06-20",
     "entries": null
   },
   {
@@ -5559,7 +5559,7 @@
     "date": "14.-15.08.2027",
     "date_sort": "2027-08-14T03:00:00+03:00",
     "end_date_sort": "2027-08-15T03:00:00+03:00",
-    "entry_date": "03.07.-24.07.",
+    "entry_date": "03.07.-25.07.",
     "location": "Savitaipale",
     "coordinates": [
       61.1977254,
@@ -5568,9 +5568,9 @@
     "name": "Kymenläänin kennelpiiri ry.n piirinmestaruus ja Karjala-Cup",
     "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
     "official": {
-      "name": "",
+      "name": "Sari Tyni",
       "phone": "",
-      "email": ""
+      "email": "sarityni69@gmail.com"
     },
     "secretary": {
       "name": "Inka Tirkkonen",
@@ -5581,7 +5581,9 @@
       "Puttonen Pasi-Petteri"
     ],
     "description": "Koe on Kymenläänin kennelpiiri ry.n piirinmestaruuskoe, etusijalla ovat Kymenläänin kennelpiirin alueella asuvat koirakot. Kaakon Noutajakoirayhdistyksen jäsenyys ei oikeuta edullisempaan koemaksuun",
-    "cost": "",
+    "cost": {
+      "normal": 50
+    },
     "cost_member": "",
     "classes": [
       {
@@ -5612,7 +5614,7 @@
     "places": 24,
     "state": "tentative",
     "entry_start": "2027-07-03",
-    "entry_end": "2027-07-24",
+    "entry_end": "2027-07-25",
     "entries": null
   },
   {
