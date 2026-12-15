@@ -632,7 +632,7 @@
       "Väisänen Riitta",
       "Tuomi Pekka"
     ],
-    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.",
+    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
     "cost": {
       "normal": 45
     },
@@ -1393,7 +1393,7 @@
       "Sipola Miso",
       "Salo Mervi"
     ],
-    "description": "Kokeeseen ovat oikeutettuja ilmoittautumaan Suomessa rekisteröidyt noutajat, jotka ovat saavuttaneet KVA-WT arvon tai vähintään yhden VOI1-tuloksen WT-kokeessa, joka on saatu kokeen ilmoittautumisajan päättymistä edeltävän 12 kuukauden aikana. Ilmoittautumismaksu sisältää lounaan. Saman ohjaajan toinen koira 50e. Koemaksun palautus: koiran tai ohjaajan sairaus (lääkärintodistus) tai nartun juoksu. \n",
+    "description": "Kokeeseen ovat oikeutettuja ilmoittautumaan Suomessa rekisteröidyt noutajat, jotka ovat saavuttaneet KVA-WT arvon tai vähintään yhden VOI1-tuloksen WT-kokeessa, joka on saatu kokeen ilmoittautumisajan päättymistä edeltävän 12 kuukauden aikana. Ilmoittautumismaksu sisältää lounaan. Saman ohjaajan toinen koira 50e. Koemaksun palautus: koiran tai ohjaajan sairaus (lääkärintodistus) tai nartun juoksu. Maksupalautuksesta vähennetään 5 € pankkikulu. \n",
     "cost": {
       "normal": 60,
       "custom": {
@@ -1458,7 +1458,7 @@
       "Sipola Miso",
       "Salo Mervi"
     ],
-    "description": "",
+    "description": "Kokeeseen ovat oikeutettuja ilmoittautumaan Suomessa rekisteröidyt noutajat, jotka ovat saavuttaneet KVA-WT arvon tai vähintään yhden VOI1-tuloksen WT-kokeessa, joka on saatu kokeen ilmoittautumisajan päättymistä edeltävän 12 kuukauden aikana. Ilmoittautumismaksu sisältää lounaan. Saman ohjaajan toinen koira 50e. Koemaksun palautus: koiran tai ohjaajan sairaus (lääkärintodistus) tai nartun juoksu. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
     "cost": "",
     "cost_member": "",
     "classes": [
@@ -1918,7 +1918,7 @@
     "judges": [
       "Salonen Susanna"
     ],
-    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.",
+    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
     "cost": {
       "normal": 55
     },
@@ -2068,7 +2068,7 @@
     "judges": [
       "Salonen Tommy"
     ],
-    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.\n\n",
+    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. \n\n",
     "cost": {
       "normal": 55
     },
@@ -2157,7 +2157,7 @@
     "judges": [
       "Kestilä-Kekkonen Elina"
     ],
-    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.\n\n",
+    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. \n\n",
     "cost": 55,
     "cost_member": 45,
     "classes": [],
@@ -2500,7 +2500,7 @@
     "judges": [
       "Kestilä-Kekkonen Elina"
     ],
-    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.\n\n",
+    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. \n\n",
     "cost": 55,
     "cost_member": 45,
     "classes": [],
@@ -2904,6 +2904,48 @@
     "entries": null
   },
   {
+    "id": "OMm3_YywAy",
+    "type": "NOU",
+    "levels": "N/A",
+    "date": "22.06.2027",
+    "date_sort": "2027-06-22T03:00:00+03:00",
+    "end_date_sort": "2027-06-22T03:00:00+03:00",
+    "entry_date": "11.05.-01.06.",
+    "location": "Kajaani",
+    "coordinates": [
+      64.2247169,
+      27.7337773
+    ],
+    "name": "Noutajien Taipumuskoe",
+    "organizer": "KAINUUN NOUTAJAT RY",
+    "official": {
+      "name": "Saana Ylönen",
+      "phone": "0503818495",
+      "email": "koesihteeri@kainuunnoutajat.fi"
+    },
+    "secretary": {
+      "name": "Saana Ylönen",
+      "phone": "0503818495",
+      "email": "koesihteeri@kainuunnoutajat.fi"
+    },
+    "judges": [
+      "Rönty Sanna-Maija"
+    ],
+    "description": "Iltakoe, alkaa n. klo 15.",
+    "cost": {
+      "normal": 50
+    },
+    "cost_member": {
+      "normal": 45
+    },
+    "classes": [],
+    "places": 10,
+    "state": "tentative",
+    "entry_start": "2027-05-11",
+    "entry_end": "2027-06-01",
+    "entries": null
+  },
+  {
     "id": "SqWES-r0Fj",
     "type": "NOU",
     "levels": "N/A",
@@ -2931,7 +2973,7 @@
     "judges": [
       "Fontell Ari-Pekka"
     ],
-    "description": "Etusija järjestävän yhdistyksen jäsenillä sekä yhdistyksen kokeissa talkoilleilla. (Koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenten osallistumismaksu 45 €. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.",
+    "description": "Etusija järjestävän yhdistyksen jäsenillä sekä yhdistyksen kokeissa talkoilleilla. (Koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenten osallistumismaksu 45 €. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
     "cost": {
       "normal": 55
     },
@@ -3898,80 +3940,6 @@
     "entries": null
   },
   {
-    "id": "0sp7Rplx-e",
-    "type": "NOWT",
-    "levels": "ALO (La, Su), AVO (La, Su), VOI (La, Su)",
-    "date": "17.-18.07.2027",
-    "date_sort": "2027-07-17T03:00:00+03:00",
-    "end_date_sort": "2027-07-18T03:00:00+03:00",
-    "entry_date": "05.06.-26.06.",
-    "location": "Kajaani",
-    "coordinates": [
-      64.2247169,
-      27.7337773
-    ],
-    "name": "",
-    "organizer": "KAINUUN NOUTAJAT RY",
-    "official": {
-      "name": "Hanna-Mari Ruuskanen",
-      "phone": "",
-      "email": ""
-    },
-    "secretary": {
-      "name": "Hanna-Mari Ruuskanen",
-      "phone": "",
-      "email": ""
-    },
-    "judges": [
-      "Pöppönen Pasi",
-      "Tuomi Pekka"
-    ],
-    "description": "",
-    "cost": {
-      "normal": 45
-    },
-    "cost_member": {
-      "normal": 40
-    },
-    "classes": [
-      {
-        "class": "ALO",
-        "date": "2027-07-17",
-        "judge": []
-      },
-      {
-        "class": "AVO",
-        "date": "2027-07-17",
-        "judge": []
-      },
-      {
-        "class": "VOI",
-        "date": "2027-07-17",
-        "judge": []
-      },
-      {
-        "class": "ALO",
-        "date": "2027-07-18",
-        "judge": []
-      },
-      {
-        "class": "AVO",
-        "date": "2027-07-18",
-        "judge": []
-      },
-      {
-        "class": "VOI",
-        "date": "2027-07-18",
-        "judge": []
-      }
-    ],
-    "places": null,
-    "state": "tentative",
-    "entry_start": "2027-06-05",
-    "entry_end": "2027-06-26",
-    "entries": null
-  },
-  {
     "id": "SWFkkUAmuq",
     "type": "NOME-B",
     "levels": "VOI (La)",
@@ -4021,6 +3989,118 @@
     "state": "tentative",
     "entry_start": "2027-06-21",
     "entry_end": "2027-07-04",
+    "entries": null
+  },
+  {
+    "id": "GuTd61R8vQ",
+    "type": "NOWT",
+    "levels": "ALO (La), AVO (La)",
+    "date": "17.07.2027",
+    "date_sort": "2027-07-17T03:00:00+03:00",
+    "end_date_sort": "2027-07-17T03:00:00+03:00",
+    "entry_date": "05.06.-26.06.",
+    "location": "Kajaani",
+    "coordinates": [
+      64.2247169,
+      27.7337773
+    ],
+    "name": "",
+    "organizer": "KAINUUN NOUTAJAT RY",
+    "official": {
+      "name": "Minna Rajalampi",
+      "phone": "0440 722 608",
+      "email": "koesihteeri@kainuunnoutajat.fi"
+    },
+    "secretary": {
+      "name": "Minna Rajalampi",
+      "phone": "0440 722 608",
+      "email": "koesihteeri@kainuunnoutajat.fi"
+    },
+    "judges": [
+      "Pöppönen Pasi",
+      "Tuomi Pekka"
+    ],
+    "description": "",
+    "cost": {
+      "normal": 45
+    },
+    "cost_member": {
+      "normal": 40
+    },
+    "classes": [
+      {
+        "class": "ALO",
+        "date": "2027-07-17",
+        "groups": [
+          "kp"
+        ],
+        "judge": []
+      },
+      {
+        "class": "AVO",
+        "date": "2027-07-17",
+        "groups": [
+          "kp"
+        ],
+        "judge": []
+      }
+    ],
+    "places": null,
+    "state": "tentative",
+    "entry_start": "2027-06-05",
+    "entry_end": "2027-06-26",
+    "entries": null
+  },
+  {
+    "id": "DeVdfAH0r5",
+    "type": "NOWT",
+    "levels": "VOI (La)",
+    "date": "17.07.2027",
+    "date_sort": "2027-07-17T03:00:00+03:00",
+    "end_date_sort": "2027-07-17T03:00:00+03:00",
+    "entry_date": "05.06.-26.06.",
+    "location": "Kajaani",
+    "coordinates": [
+      64.2247169,
+      27.7337773
+    ],
+    "name": "Kainuun kennelpiirin WT-piirinmestaruus",
+    "organizer": "KAINUUN NOUTAJAT RY",
+    "official": {
+      "name": "Minna Rajalampi",
+      "phone": "0440 722 608",
+      "email": "koesihteeri@kainuunnoutajat.fi"
+    },
+    "secretary": {
+      "name": "Minna Rajalampi",
+      "phone": "0440 722 608",
+      "email": "koesihteeri@kainuunnoutajat.fi"
+    },
+    "judges": [
+      "Pöppönen Pasi",
+      "Tuomi Pekka"
+    ],
+    "description": "",
+    "cost": {
+      "normal": 45
+    },
+    "cost_member": {
+      "normal": 40
+    },
+    "classes": [
+      {
+        "class": "VOI",
+        "date": "2027-07-17",
+        "groups": [
+          "kp"
+        ],
+        "judge": []
+      }
+    ],
+    "places": null,
+    "state": "tentative",
+    "entry_start": "2027-06-05",
+    "entry_end": "2027-06-26",
     "entries": null
   },
   {
@@ -4120,6 +4200,65 @@
     "entries": null
   },
   {
+    "id": "0sp7Rplx-e",
+    "type": "NOWT",
+    "levels": "ALO (Su), AVO (Su), VOI (Su)",
+    "date": "18.07.2027",
+    "date_sort": "2027-07-18T03:00:00+03:00",
+    "end_date_sort": "2027-07-18T03:00:00+03:00",
+    "entry_date": "06.06.-27.06.",
+    "location": "Kajaani",
+    "coordinates": [
+      64.2247169,
+      27.7337773
+    ],
+    "name": "",
+    "organizer": "KAINUUN NOUTAJAT RY",
+    "official": {
+      "name": "Hanna-Mari Ruuskanen",
+      "phone": "0445110285",
+      "email": "koesihteeri@kainuunnoutajat.fi"
+    },
+    "secretary": {
+      "name": "Hanna-Mari Ruuskanen",
+      "phone": "0445110285",
+      "email": "koesihteeri@kainuunnoutajat.fi"
+    },
+    "judges": [
+      "Pöppönen Pasi",
+      "Tuomi Pekka"
+    ],
+    "description": "",
+    "cost": {
+      "normal": 45
+    },
+    "cost_member": {
+      "normal": 40
+    },
+    "classes": [
+      {
+        "class": "ALO",
+        "date": "2027-07-18",
+        "judge": []
+      },
+      {
+        "class": "AVO",
+        "date": "2027-07-18",
+        "judge": []
+      },
+      {
+        "class": "VOI",
+        "date": "2027-07-18",
+        "judge": []
+      }
+    ],
+    "places": null,
+    "state": "tentative",
+    "entry_start": "2027-06-06",
+    "entry_end": "2027-06-27",
+    "entries": null
+  },
+  {
     "id": "HNmTyk9ZoK",
     "type": "NOME-B",
     "levels": "AVO (Su)",
@@ -4201,7 +4340,7 @@
     "judges": [
       "Martikainen Maarit"
     ],
-    "description": "Etusija järjestävän yhdistyksen jäsenillä sekä yhdistyksen kokeissa talkoilleilla. (Koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenten osallistumismaksu 45 €. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.",
+    "description": "Etusija järjestävän yhdistyksen jäsenillä sekä yhdistyksen kokeissa talkoilleilla. (Koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenten osallistumismaksu 45 €. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
     "cost": {
       "normal": 55
     },
@@ -4582,7 +4721,7 @@
     "judges": [
       "Hiltunen Taru"
     ],
-    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.",
+    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
     "cost": {
       "normal": 55
     },
@@ -4630,7 +4769,7 @@
     "judges": [
       "Hiltunen Niko"
     ],
-    "description": "Piirinmestaruuskoe. Etusija Salpausselän kennelpiirin alueella asuvilla piirinmestaruudesta kilpailevilla koirakoilla.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.",
+    "description": "Piirinmestaruuskoe. Etusija Salpausselän kennelpiirin alueella asuvilla piirinmestaruudesta kilpailevilla koirakoilla.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
     "cost": {
       "normal": 55
     },
@@ -4837,7 +4976,7 @@
     "judges": [
       "Hiltunen Niko"
     ],
-    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.",
+    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
     "cost": {
       "normal": 55
     },
@@ -4885,7 +5024,7 @@
     "judges": [
       "Hiltunen Taru"
     ],
-    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.",
+    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
     "cost": {
       "normal": 55
     },
@@ -5758,7 +5897,7 @@
       "Torila Mika",
       "Väisänen Riitta"
     ],
-    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.",
+    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
     "cost": {
       "normal": 45
     },
@@ -5899,7 +6038,7 @@
     "judges": [
       "Villikka Katja"
     ],
-    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.\n\n",
+    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. \n\n",
     "cost": 55,
     "cost_member": 45,
     "classes": [],
@@ -6182,7 +6321,7 @@
     "judges": [
       "Fontell Ari-Pekka"
     ],
-    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima.",
+    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu maksetaan vasta koepaikan varmistuttua. Maksu on maksettava 2 vrk:n kuluessa koekutsun vastaanottamisesta. Tämän jälkeen maksamaton koepaikka luovutetaan seuraavalle jonossa. Koemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
     "cost": {
       "normal": 55
     },
@@ -7117,58 +7256,6 @@
     "entries": null
   },
   {
-    "id": "7UbwaOVd94",
-    "type": "NOWT",
-    "levels": "VOI (La)",
-    "date": "25.09.2027",
-    "date_sort": "2027-09-25T03:00:00+03:00",
-    "end_date_sort": "2027-09-25T03:00:00+03:00",
-    "entry_date": "14.08.-04.09.",
-    "location": "Kouvola",
-    "coordinates": [
-      60.8679237,
-      26.7041116
-    ],
-    "name": "Mock-Trial",
-    "organizer": "KAAKON NOUTAJAKOIRAYHDISTYS RY",
-    "official": {
-      "name": "Jukka Simpura",
-      "phone": "",
-      "email": "jukkasimpura1@gmail.com"
-    },
-    "secretary": {
-      "name": "Nina Torri",
-      "phone": "",
-      "email": "ninatorri@msn.com"
-    },
-    "judges": [
-      "Lähteenaro Janne",
-      "Ahola Pauliina"
-    ],
-    "description": "Samana päivänä järjestetään kaksi eri koetta, eri tuomareilla. Tämä koe alkaa aamulla .",
-    "cost": {
-      "normal": 50
-    },
-    "cost_member": {
-      "normal": 40
-    },
-    "classes": [
-      {
-        "class": "VOI",
-        "date": "2027-09-25",
-        "groups": [
-          "kp"
-        ],
-        "judge": []
-      }
-    ],
-    "places": 16,
-    "state": "tentative",
-    "entry_start": "2027-08-14",
-    "entry_end": "2027-09-04",
-    "entries": null
-  },
-  {
     "id": "ORHFxJovGZ",
     "type": "NOWT",
     "levels": "VOI (La)",
@@ -7197,12 +7284,12 @@
       "Salo Mervi",
       "Schön Esa"
     ],
-    "description": "Samana päivänä järjestetään kaksi eri koetta, eri tuomareilla. Tämä koe alkaa iltapäivällä .",
+    "description": "",
     "cost": {
-      "normal": 50
+      "normal": 45
     },
     "cost_member": {
-      "normal": 40
+      "normal": 35
     },
     "classes": [
       {
@@ -7478,7 +7565,7 @@
     "judges": [
       ""
     ],
-    "description": "Päijät-Hämeen Noutajakoirayhdistyksen jäsentenvälinen NOVIISI & MESTARUUS kisataan 13.11.2027 Heinolassa. \nKisan yhteydessä pidetään yhdistyksen syyskokous. \n\n\nLeikkimieliseen kisaan voi osallistua koiralla, joka on vähintään 9kk vanha ja jonka rokotukset ovat Kennelliiton ohjeiden mukaisesti kunnossa. Koe toteutetaan dameilla.\n\nNoviisiluokkaan saa osallistua koiralla, jolla on korkeintaan ALO2-tulos nomeB/WT-kokeesta. Taipumuskoetulosta ei vaadita. Ilmoittauduthan noviisiluokkaan tulevalla koiralla ALO-luokkaan.\n\nMestaruus-luokkaan osallistuvalla koiralla tulee olla vähintään ALO1-tulos NomeB/WT-kokeesta. Ilmoittauduthan mestaruusluokkaan tulevalla koiralla AVO-luokkaan.\n\nIlmoittautumiset kisaan 1.11.2027 mennessä SNJ:n koekalenterin kautta. Ilmoita lisätietoja-kohdassa kumpaan luokkaan haluat osallistua.\nOsallistumismaksu 25€/koira (sisältää pientä purtavaa ja kahvin/teen)",
+    "description": "Päijät-Hämeen Noutajakoirayhdistyksen jäsentenvälinen NOVIISI & MESTARUUS kisataan 13.11.2027 Heinolassa. \nKisan yhteydessä pidetään yhdistyksen syyskokous. \n\n\nLeikkimieliseen kisaan voi osallistua koiralla, joka on vähintään 9kk vanha ja jonka rokotukset ovat Kennelliiton ohjeiden mukaisesti kunnossa. Koe toteutetaan dameilla.\n\nNoviisiluokkaan saa osallistua koiralla, jolla on korkeintaan ALO2-tulos nomeB/WT-kokeesta. Taipumuskoetulosta ei vaadita. Ilmoittauduthan noviisiluokkaan tulevalla koiralla ALO-luokkaan.\n\nMestaruus-luokkaan osallistuvalla koiralla tulee olla vähintään ALO1-tulos NomeB/WT-kokeesta. Ilmoittauduthan mestaruusluokkaan tulevalla koiralla AVO-luokkaan.\n\nIlmoittautumiset kisaan 1.11.2027 mennessä SNJ:n koekalenterin kautta. Ilmoita lisätietoja-kohdassa kumpaan luokkaan haluat osallistua.\nOsallistumismaksu 25€/koira (sisältää pientä purtavaa ja kahvin/teen). Maksupalautuksesta vähennetään 5 € pankkikulu. ",
     "cost": {
       "normal": 25
     },
