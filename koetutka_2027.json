@@ -2174,7 +2174,7 @@
     "date": "12.06.2027",
     "date_sort": "2027-06-12T03:00:00+03:00",
     "end_date_sort": "2027-06-12T03:00:00+03:00",
-    "entry_date": "01.05.-22.05.",
+    "entry_date": "01.05.-23.05.",
     "location": "Oulun ymp",
     "coordinates": [
       65.0593277,
@@ -2208,7 +2208,7 @@
     "places": 15,
     "state": "tentative",
     "entry_start": "2027-05-01",
-    "entry_end": "2027-05-22",
+    "entry_end": "2027-05-23",
     "entries": null
   },
   {
@@ -2435,7 +2435,7 @@
     "date": "13.06.2027",
     "date_sort": "2027-06-13T03:00:00+03:00",
     "end_date_sort": "2027-06-13T03:00:00+03:00",
-    "entry_date": "02.05.-23.05.",
+    "entry_date": "01.05.-23.05.",
     "location": "Oulun ymp",
     "coordinates": [
       65.0593277,
@@ -2468,7 +2468,7 @@
     ],
     "places": 16,
     "state": "tentative",
-    "entry_start": "2027-05-02",
+    "entry_start": "2027-05-01",
     "entry_end": "2027-05-23",
     "entries": null
   },
@@ -3468,7 +3468,8 @@
       "email": ""
     },
     "judges": [
-      "Tenhunen Matti"
+      "Tenhunen Matti",
+      "Tuomi Pekka"
     ],
     "description": "",
     "cost": "",
@@ -4624,7 +4625,7 @@
     "date": "30.-01.08.2027",
     "date_sort": "2027-07-30T03:00:00+03:00",
     "end_date_sort": "2027-08-01T03:00:00+03:00",
-    "entry_date": "18.06.-09.07.",
+    "entry_date": "14.06.-11.07.",
     "location": "Raasepori",
     "coordinates": [
       59.9285263,
@@ -4651,8 +4652,8 @@
     "classes": [],
     "places": null,
     "state": "tentative",
-    "entry_start": "2027-06-18",
-    "entry_end": "2027-07-09",
+    "entry_start": "2027-06-14",
+    "entry_end": "2027-07-11",
     "entries": null
   },
   {
@@ -4662,7 +4663,7 @@
     "date": "30.-01.08.2027",
     "date_sort": "2027-07-30T03:00:00+03:00",
     "end_date_sort": "2027-08-01T03:00:00+03:00",
-    "entry_date": "18.06.-09.07.",
+    "entry_date": "14.06.-11.07.",
     "location": "Raasepori",
     "coordinates": [
       59.9285263,
@@ -4689,8 +4690,8 @@
     "classes": [],
     "places": null,
     "state": "tentative",
-    "entry_start": "2027-06-18",
-    "entry_end": "2027-07-09",
+    "entry_start": "2027-06-14",
+    "entry_end": "2027-07-11",
     "entries": null
   },
   {
@@ -5819,7 +5820,7 @@
     "date": "14.08.2027",
     "date_sort": "2027-08-14T03:00:00+03:00",
     "end_date_sort": "2027-08-14T03:00:00+03:00",
-    "entry_date": "03.07.-24.07.",
+    "entry_date": "04.07.-25.07.",
     "location": "Oulun ymp",
     "coordinates": [
       65.0593277,
@@ -5864,8 +5865,8 @@
     ],
     "places": 24,
     "state": "tentative",
-    "entry_start": "2027-07-03",
-    "entry_end": "2027-07-24",
+    "entry_start": "2027-07-04",
+    "entry_end": "2027-07-25",
     "entries": null
   },
   {
@@ -5992,7 +5993,7 @@
       "email": ""
     },
     "judges": [
-      "Fontell Ari-Pekka"
+      "Uusimäki Pekka"
     ],
     "description": "",
     "cost": "",
@@ -6227,7 +6228,7 @@
       "email": "piia.k4@gmail.com"
     },
     "judges": [
-      "Uusimäki Pekka"
+      "Fontell Ari-Pekka"
     ],
     "description": "",
     "cost": "",
