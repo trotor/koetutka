@@ -1136,8 +1136,12 @@
       "Luomanen Timo"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [
       {
         "class": "ALO",
@@ -1150,7 +1154,7 @@
         "judge": []
       }
     ],
-    "places": null,
+    "places": 26,
     "state": "tentative",
     "entry_start": "2027-04-03",
     "entry_end": "2027-04-24",
@@ -1250,8 +1254,12 @@
       "Luomanen Timo"
     ],
     "description": "Voittajaluokan koe on Pohjois-Pohjanmaan kennelpiirin mestaruuskoe, johon on etusija Pohjois-Pohjanmaan kennelpiirin alueella asuvilla ja järjestävän yhdistyksen jäsenillä.\n\nMaksunpalautuksista pidätetään 5 € käsittelykulu, jos ohjaaja peruu ilmoittautumisen. Mikäli yhdistys peruu ilmoittautumisen (ei mahdu kokeeseen), osallistumismaksu palautetaan täysimääräisenä.",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [
       {
         "class": "VOI",
@@ -1259,7 +1267,7 @@
         "judge": []
       }
     ],
-    "places": null,
+    "places": 14,
     "state": "tentative",
     "entry_start": "2027-04-03",
     "entry_end": "2027-04-24",
@@ -1295,8 +1303,12 @@
       "Luomanen Timo"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [
       {
         "class": "ALO",
@@ -1853,6 +1865,44 @@
     "entries": null
   },
   {
+    "id": "x41cCIjxym",
+    "type": "NOU",
+    "levels": "N/A",
+    "date": "05.-06.06.2027",
+    "date_sort": "2027-06-05T03:00:00+03:00",
+    "end_date_sort": "2027-06-06T03:00:00+03:00",
+    "entry_date": "26.04.-24.05.",
+    "location": "Kouvola",
+    "coordinates": [
+      60.8679237,
+      26.7041116
+    ],
+    "name": "",
+    "organizer": "SUOMEN SILEÄKARVAISET NOUTAJAT RY",
+    "official": {
+      "name": "",
+      "phone": "",
+      "email": ""
+    },
+    "secretary": {
+      "name": "Piia Piiparinen",
+      "phone": "",
+      "email": "flatti87@gmail.com"
+    },
+    "judges": [
+      "Toskala Mika"
+    ],
+    "description": "",
+    "cost": "",
+    "cost_member": "",
+    "classes": [],
+    "places": 32,
+    "state": "tentative",
+    "entry_start": "2027-04-26",
+    "entry_end": "2027-05-24",
+    "entries": null
+  },
+  {
     "id": "i137siZSp_",
     "type": "NOU",
     "levels": "N/A",
@@ -2196,8 +2246,12 @@
       "Turunen Vesa"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [
       {
         "class": "ALO",
@@ -2369,8 +2423,12 @@
       "Rönty Sanna-Maija"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [],
     "places": 32,
     "state": "tentative",
@@ -2457,8 +2515,12 @@
       "Turunen Vesa"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [
       {
         "class": "AVO",
@@ -3841,8 +3903,12 @@
       "Tenhonen Tanja"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [],
     "places": 12,
     "state": "tentative",
@@ -5074,8 +5140,12 @@
       "Sihvonen Tapio"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [],
     "places": 12,
     "state": "tentative",
@@ -5843,8 +5913,12 @@
       "Fontell Ari-Pekka"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [
       {
         "class": "VOI",
@@ -5996,8 +6070,12 @@
       "Uusimäki Pekka"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [
       {
         "class": "ALO",
@@ -6231,8 +6309,12 @@
       "Fontell Ari-Pekka"
     ],
     "description": "",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [
       {
         "class": "AVO",
@@ -7376,8 +7458,12 @@
       "Turunen Vesa"
     ],
     "description": "Voittajaluokan koe on Pohjois-Pohjanmaan kennelpiirin mestaruuskoe, johon on etusija Pohjois-Pohjanmaan kennelpiirin alueella asuvilla ja järjestävän yhdistyksen jäsenillä.\n\nMaksupalautuksista peritään 5€ käsittelykulu, jos ohjaaja peruu ilmoittautumisen. Jos yhdistys peruu ilmoittautumisen (ei mahdu kokeeseen), osallistumismaksu palautetaan täysimääräisenä. \n",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [
       {
         "class": "VOI",
@@ -7481,15 +7567,19 @@
       ""
     ],
     "description": "Maksupalautuksista peritään 5€ käsittelykulu, jos ohjaaja peruu ilmoittautumisen. Jos yhdistys peruu ilmoittautumisen (ei mahdu kokeeseen), osallistumismaksu palautetaan täysimääräisenä. \n",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [
       {
         "class": "AVO",
         "date": "2027-09-26"
       }
     ],
-    "places": 15,
+    "places": 16,
     "state": "tentative",
     "entry_start": "2027-08-15",
     "entry_end": "2027-09-05",
@@ -7524,8 +7614,12 @@
       ""
     ],
     "description": "Maksupalautuksista peritään 5€ käsittelykulu, jos ohjaaja peruu ilmoittautumisen. Jos yhdistys peruu ilmoittautumisen (ei mahdu kokeeseen), osallistumismaksu palautetaan täysimääräisenä. \n",
-    "cost": "",
-    "cost_member": "",
+    "cost": {
+      "normal": 47
+    },
+    "cost_member": {
+      "normal": 42
+    },
     "classes": [
       {
         "class": "ALO",
