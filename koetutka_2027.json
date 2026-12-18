@@ -1470,9 +1470,13 @@
       "Sipola Miso",
       "Salo Mervi"
     ],
-    "description": "Kokeeseen ovat oikeutettuja ilmoittautumaan Suomessa rekisteröidyt noutajat, jotka ovat saavuttaneet KVA-WT arvon tai vähintään yhden VOI1-tuloksen WT-kokeessa, joka on saatu kokeen ilmoittautumisajan päättymistä edeltävän 12 kuukauden aikana. Ilmoittautumismaksu sisältää lounaan. Saman ohjaajan toinen koira 50e. Koemaksun palautus: koiran tai ohjaajan sairaus (lääkärintodistus) tai nartun juoksu. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
-    "cost": "",
-    "cost_member": "",
+    "description": "Etusija Päijät-Hämeen Noutajakoirayhdistyksen jäsenillä sekä novascotiannoutajllla ja edellemainittujen kokeissa talkoilleilla (koe anotaan \"etusijalla järjestäjän kutsumat koirat\". Näitä voi olla 1/3 kokeen osallistujista.) Jäsenyys oltava voimassa ilmoittautumisajan alkaessa.\n\nKoemaksu palautetaan koepaikan saaneille (arvonnasta tai varasijalta) vain Kennelliiton sääntöjen määräämästä syystä. Tällaisia syitä ovat koiran sairaus, ohjaajan sairaus tai narttukoiralla alkanut kiima. Maksupalautuksesta vähennetään 5 € pankkikulu. ",
+    "cost": {
+      "normal": 45
+    },
+    "cost_member": {
+      "normal": 40
+    },
     "classes": [
       {
         "class": "ALO",
@@ -1811,7 +1815,7 @@
     "date": "05.06.2027",
     "date_sort": "2027-06-05T03:00:00+03:00",
     "end_date_sort": "2027-06-05T03:00:00+03:00",
-    "entry_date": "24.04.-15.05.",
+    "entry_date": "26.04.-16.05.",
     "location": "Toivakka",
     "coordinates": [
       62.0962173,
@@ -1860,8 +1864,8 @@
     ],
     "places": 12,
     "state": "tentative",
-    "entry_start": "2027-04-24",
-    "entry_end": "2027-05-15",
+    "entry_start": "2027-04-26",
+    "entry_end": "2027-05-16",
     "entries": null
   },
   {
@@ -2037,7 +2041,7 @@
     "date": "06.06.2027",
     "date_sort": "2027-06-06T03:00:00+03:00",
     "end_date_sort": "2027-06-06T03:00:00+03:00",
-    "entry_date": "25.04.-16.05.",
+    "entry_date": "26.04.-16.05.",
     "location": "Toivakka",
     "coordinates": [
       62.0962173,
@@ -2086,7 +2090,7 @@
     ],
     "places": 12,
     "state": "tentative",
-    "entry_start": "2027-04-25",
+    "entry_start": "2027-04-26",
     "entry_end": "2027-05-16",
     "entries": null
   },
@@ -4219,7 +4223,7 @@
     "date": "17.07.2027",
     "date_sort": "2027-07-17T03:00:00+03:00",
     "end_date_sort": "2027-07-17T03:00:00+03:00",
-    "entry_date": "05.06.-26.06.",
+    "entry_date": "07.06.-27.06.",
     "location": "Heinola",
     "coordinates": [
       61.2027188,
@@ -4262,8 +4266,8 @@
     ],
     "places": 15,
     "state": "tentative",
-    "entry_start": "2027-06-05",
-    "entry_end": "2027-06-26",
+    "entry_start": "2027-06-07",
+    "entry_end": "2027-06-27",
     "entries": null
   },
   {
@@ -4332,7 +4336,7 @@
     "date": "18.07.2027",
     "date_sort": "2027-07-18T03:00:00+03:00",
     "end_date_sort": "2027-07-18T03:00:00+03:00",
-    "entry_date": "06.06.-27.06.",
+    "entry_date": "07.06.-27.06.",
     "location": "Heinola",
     "coordinates": [
       61.2027188,
@@ -4375,7 +4379,7 @@
     ],
     "places": 15,
     "state": "tentative",
-    "entry_start": "2027-06-06",
+    "entry_start": "2027-06-07",
     "entry_end": "2027-06-27",
     "entries": null
   },
@@ -7630,6 +7634,44 @@
     "state": "tentative",
     "entry_start": "2027-08-15",
     "entry_end": "2027-09-05",
+    "entries": null
+  },
+  {
+    "id": "eHVXU0FpwS",
+    "type": "NOME-A",
+    "levels": "N/A",
+    "date": "16.-17.10.2027",
+    "date_sort": "2027-10-16T03:00:00+03:00",
+    "end_date_sort": "2027-10-17T03:00:00+03:00",
+    "entry_date": "04.09.-25.09.",
+    "location": "Janakkala",
+    "coordinates": [
+      60.9063816,
+      24.6186447
+    ],
+    "name": "Noutajien Pohjoismaiden Mestaruus",
+    "organizer": "LABRADORINNOUTAJAKERHO R.Y.",
+    "official": {
+      "name": "",
+      "phone": "",
+      "email": ""
+    },
+    "secretary": {
+      "name": "",
+      "phone": "",
+      "email": ""
+    },
+    "judges": [
+      "Sipola Miso"
+    ],
+    "description": "",
+    "cost": "",
+    "cost_member": "",
+    "classes": [],
+    "places": null,
+    "state": "tentative",
+    "entry_start": "2027-09-04",
+    "entry_end": "2027-09-25",
     "entries": null
   },
   {
