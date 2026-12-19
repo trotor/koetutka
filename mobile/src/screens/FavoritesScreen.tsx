@@ -237,7 +237,8 @@ const styles = StyleSheet.create({
     flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between',
     marginBottom: 8, gap: 8, flexWrap: 'wrap',
   },
-  headerActions: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  // Kolme nappia ei mahdu kapealle puhelimelle samalle riville (1.17.0: Vie TassuTiehen).
+  headerActions: { flexDirection: 'row', alignItems: 'center', gap: 6, flexWrap: 'wrap', justifyContent: 'flex-end' },
   headerBtn: {
     paddingHorizontal: 10, paddingVertical: 5, borderRadius: 999, backgroundColor: '#e8f0e6',
   },

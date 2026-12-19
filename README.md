@@ -92,7 +92,7 @@ MIT
   avaudu (`Linking.canOpenURL`), tarjotaan asennusta kaupasta tai TassuTien
   verkkoversiota. Logiikka `mobile/src/lib/tassutie.ts`
 - iOS `LSApplicationQueriesSchemes` ja Androidin `<queries>` tassutie-skeemalle
-- Versiot 1.17.0 kaikilla alustoilla (iOS build 16, Android versionCode 18)
+- Versiot 1.17.0 kaikilla alustoilla (iOS build 17, Android versionCode 19)
 
 ### v1.16.0 (2026-11-14)
 - **Mobiili**: Suosikit-välilehdelle Kuukausi-näkymä (seinäkalenteri). Koko
