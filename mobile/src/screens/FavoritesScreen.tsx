@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useRoute, type RouteProp } from '@react-navigation/native';
-import { Animated, Text, View, StyleSheet, Pressable } from 'react-native';
+import { Alert, Animated, Linking, Platform, Text, View, StyleSheet, Pressable } from 'react-native';
 import type { Event } from '@koetutka/shared';
 import { addDistances, sortEvents, isPast } from '@koetutka/shared';
 import { useStore } from '@/lib/store';
@@ -20,6 +20,7 @@ import {
   type ColorKey,
 } from '@/lib/favorite-colors';
 import { shareFavoritesList } from '@/lib/share-favorites';
+import { openInTassuTie } from '@/lib/tassutie';
 import type { FavoritesView, TabsParamList } from '../navigation';
 
 export default function FavoritesScreen() {
@@ -170,6 +171,23 @@ export default function FavoritesScreen() {
                         style={styles.headerBtn}
                       >
                         <Text style={styles.headerBtnText}>⤴ Jaa lista</Text>
+                      </Pressable>
+                    )}
+                    {items.length > 0 && (
+                      <Pressable
+                        onPress={() =>
+                          openInTassuTie(items, {
+                            os: Platform.OS,
+                            canOpenURL: (url) => Linking.canOpenURL(url),
+                            openURL: (url) => Linking.openURL(url),
+                            alert: (title, message, buttons) => Alert.alert(title, message, buttons),
+                          })
+                        }
+                        accessibilityRole="button"
+                        accessibilityLabel="Vie suosikit TassuTiehen"
+                        style={styles.headerBtn}
+                      >
+                        <Text style={styles.headerBtnText}>🐾 Vie TassuTiehen</Text>
                       </Pressable>
                     )}
                   </View>

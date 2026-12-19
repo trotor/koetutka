@@ -86,6 +86,14 @@ MIT
 
 ## Versiohistoria
 
+### v1.17.0 (2026-12-19)
+- **Mobiili**: Suosikit-välilehdelle "Vie TassuTiehen". Tulevat suosikit siirtyvät
+  TassuTie-sovellukseen linkillä `tassutie://kokeet/tuo?ids=…`; jos TassuTie ei
+  avaudu (`Linking.canOpenURL`), tarjotaan asennusta kaupasta tai TassuTien
+  verkkoversiota. Logiikka `mobile/src/lib/tassutie.ts`
+- iOS `LSApplicationQueriesSchemes` ja Androidin `<queries>` tassutie-skeemalle
+- Versiot 1.17.0 kaikilla alustoilla (iOS build 16, Android versionCode 18)
+
 ### v1.16.0 (2026-11-14)
 - **Mobiili**: Suosikit-välilehdelle Kuukausi-näkymä (seinäkalenteri). Koko
   kuukausi ruudukkona maanantaista alkaen, suosikit suosikkivärein; päivän

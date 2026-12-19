@@ -5,6 +5,15 @@
   },
   "releases": [
     {
+      "version": "1.17.0",
+      "date": "2026-12-19",
+      "title": "Suosikit TassuTiehen",
+      "items": [
+        "Suosikit-välilehden uusi Vie TassuTiehen -nappi siirtää tulevat suosikkikokeet TassuTie-sovellukseen, jossa ne lisätään koiran kalenteriin ja treenisuunnitelmaan",
+        "Jos TassuTie ei ole vielä puhelimessa, Koetutka tarjoaa sen asennusta tai kokeiden avaamista TassuTien verkkoversiossa"
+      ]
+    },
+    {
       "version": "1.16.0",
       "date": "2026-11-14",
       "title": "Suosikit kuukausikalenterina",
